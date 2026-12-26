@@ -1,8 +1,8 @@
-# Nobody Should Stay Alone
+# Nobody Should Stay
 
-*[English version](https://github.com/samy623/Nobody-Should-Stay-Alone-Showcase)*
+*[English version](https://github.com/samy623/Nobody-Should-Stay-Showcase)*
 
-![Nobody Should Stay Alone](https://samy623.github.io/assets/jeu/banniere.jpg)
+![Nobody Should Stay](https://samy623.github.io/assets/jeu/banniere.jpg?v=2)
 
 **1993. Ray descend seul, de nuit, dans les bureaux abandonnés d'Aldren. Le courant est coupé, et une seule zone peut être éclairée à la fois.**
 
